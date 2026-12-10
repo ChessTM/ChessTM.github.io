@@ -4,12 +4,13 @@ import { getAuth } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-aut
 import { getFirestore } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
 export const firebaseConfig = {
-  apiKey: "PASTE_API_KEY",
-  authDomain: "PASTE_PROJECT_ID.firebaseapp.com",
-  projectId: "PASTE_PROJECT_ID",
-  storageBucket: "PASTE_PROJECT_ID.appspot.com",
-  messagingSenderId: "PASTE_SENDER_ID",
-  appId: "PASTE_APP_ID"
+  apiKey: "AIzaSyDPlLoYFRMSJy7l0sFtyl7hx1WmsEYejf0",
+  authDomain: "chesstm-d09ca.firebaseapp.com",
+  projectId: "chesstm-d09ca",
+  storageBucket: "chesstm-d09ca.firebasestorage.app",
+  messagingSenderId: "8158053910",
+  appId: "1:8158053910:web:618aa7fd7fe54ba67a5737",
+  measurementId: "G-GMJJV0HV6E"
 };
 
 // WhatsApp number for new ID requests (country code + number, no + or spaces)
