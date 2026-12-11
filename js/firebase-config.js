@@ -10,7 +10,7 @@ export const firebaseConfig = {
   storageBucket: "chesstm-d09ca.firebasestorage.app",
   messagingSenderId: "8158053910",
   appId: "1:8158053910:web:618aa7fd7fe54ba67a5737",
-  measurementId: "G-GMJJV0HV6E"
+
 };
 
 // WhatsApp number for new ID requests (country code + number, no + or spaces)
